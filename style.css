@@ -1,0 +1,33 @@
+
+body{
+    background-color: rgb(2, 27, 59);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: aliceblue;
+}
+main{
+margin: 30px;
+}
+h1{
+color: rgb(148, 231, 224);
+margin: 30px;
+
+}
+
+p{
+    justify-content: center;
+    display: center;
+    align-items: center;
+    margin: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+button{
+    margin:100px;
+    scale: 2;
+    cursor: pointer;
+    border-radius: 10%;
+    margin-top:auto;
+}
